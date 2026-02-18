@@ -1,6 +1,6 @@
 # Temporal Self-Estimation Distortion in Autonomous AI Agents: The TEMPONIZER Correction
 
-**Max Elias Kleinschmidt¹**
+**Max Kleinschmidt¹**
 
 ¹ COSMOPHONIX Production, Mantova, Italy
 Contact: kleinz@cosmophonix.com

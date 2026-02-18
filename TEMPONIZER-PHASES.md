@@ -1,89 +1,89 @@
 # TEMPONIZER — Phase-Aware Evolution
 
-*O TEMPONIZER não é um número fixo. É um organismo que aprende o ritmo de cada fase.*
+*TEMPONIZER is not a fixed number. It is an organism that learns the rhythm of each phase.*
 
 ---
 
-## O Problema
+## The Problem
 
-O TEMPONIZER v1 tem uma regra: **divida por 20**. 
-Isso funcionou perfeitamente na Fase 0 (protótipo). Mas é uma constante.
+TEMPONIZER v1 has one rule: **divide by 20**.
+This worked perfectly in Phase 0 (prototype). But it is a constant.
 
-A realidade é que cada fase de um projeto tem uma **velocidade natural diferente**:
-- Prototipar é rápido (÷20 ou mais)
-- Integrar é médio (÷10)
-- Estabilizar é lento (÷5)
-- Polir é lentíssimo (÷3)
+The reality is that each phase of a project has a **different natural speed**:
+- Prototyping is fast (÷20 or more)
+- Integration is medium (÷10)
+- Stabilization is slow (÷5)
+- Polishing is very slow (÷3)
 
-Se o TEMPONIZER continua dizendo "÷20" na fase de estabilização, ele mente. E mentir sobre velocidade é pior que ser lento.
-
----
-
-## As Fases do Projeto (Universal)
-
-| Fase | Nome | Ritmo Natural | Ratio TEMPONIZER | Natureza |
-|------|------|---------------|------------------|----------|
-| 0 | **IGNITION** | Explosivo | ÷20-60 | Protótipo, POC, primeiros arquivos. Tudo é novo, tudo é paralelo, tudo é verde. |
-| 1 | **WIRING** | Rápido | ÷10-20 | Integração dos módulos. Conectar o que existe. Bugs de interface. |
-| 2 | **HARDENING** | Moderado | ÷5-10 | Testes reais, edge cases, error handling, retry logic. Cada bug é mais sutil. |
-| 3 | **SOUL** | Variável | ÷5-15 | Identidade, personalidade, memória. Trabalho criativo + técnico. Imprevisível. |
-| 4 | **POLISH** | Lento | ÷3-5 | UX, docs, onboarding, DX. O último 10% que leva 50% do tempo. |
-| 5 | **ORBIT** | Sustentado | ÷5-10 | Produção. Manutenção. Features incrementais. Ritmo constante. |
+If TEMPONIZER keeps saying "÷20" during the stabilization phase, it lies. And lying about speed is worse than being slow.
 
 ---
 
-## Como o TEMPONIZER se Auto-Adapta
+## Project Phases (Universal)
 
-### 1. Phase Detection (Automático)
+| Phase | Name | Natural Pace | TEMPONIZER Ratio | Nature |
+|-------|------|-------------|------------------|--------|
+| 0 | **IGNITION** | Explosive | ÷20-60 | Prototype, POC, first files. Everything is new, everything is parallel, everything is greenfield. |
+| 1 | **WIRING** | Fast | ÷10-20 | Module integration. Connecting what exists. Interface bugs. |
+| 2 | **HARDENING** | Moderate | ÷5-10 | Real tests, edge cases, error handling, retry logic. Each bug is more subtle. |
+| 3 | **SOUL** | Variable | ÷5-15 | Identity, personality, memory. Creative + technical work. Unpredictable. |
+| 4 | **POLISH** | Slow | ÷3-5 | UX, docs, onboarding, DX. The last 10% that takes 50% of the time. |
+| 5 | **ORBIT** | Sustained | ÷5-10 | Production. Maintenance. Incremental features. Constant pace. |
 
-O TEMPONIZER observa **sinais** pra detectar a fase atual:
+---
+
+## How TEMPONIZER Self-Adapts
+
+### 1. Phase Detection (Automatic)
+
+TEMPONIZER observes **signals** to detect the current phase:
 
 ```
 IGNITION signals:
-  - Muitos arquivos novos criados (>5 por sessão)
-  - Poucos erros de integração
-  - Tasks tipo "create", "build", "design"
+  - Many new files created (>5 per session)
+  - Few integration errors
+  - Tasks of type "create", "build", "design"
 
 WIRING signals:
-  - Imports entre módulos aumentam
-  - Erros de "not found", "undefined", "type mismatch"
-  - Tasks tipo "connect", "integrate", "wire"
+  - Inter-module imports increasing
+  - Errors of type "not found", "undefined", "type mismatch"
+  - Tasks of type "connect", "integrate", "wire"
 
 HARDENING signals:
-  - Testes sendo escritos/rodados
-  - Erros mais sutis (race conditions, edge cases)
-  - Tasks tipo "fix", "handle", "retry", "validate"
+  - Tests being written/run
+  - More subtle errors (race conditions, edge cases)
+  - Tasks of type "fix", "handle", "retry", "validate"
 
 SOUL signals:
-  - System prompts sendo refinados
+  - System prompts being refined
   - Personality/identity work
   - Memory/context tuning
-  - Tasks tipo "tune", "calibrate", "personalize"
+  - Tasks of type "tune", "calibrate", "personalize"
 
 POLISH signals:
   - README, docs, examples
   - UI micro-adjustments (CSS tweaks, copy changes)
-  - Tasks tipo "document", "polish", "refine"
+  - Tasks of type "document", "polish", "refine"
 
 ORBIT signals:
   - Deploys, releases, version bumps
   - Bug fixes < features
-  - Tasks tipo "deploy", "release", "patch"
+  - Tasks of type "deploy", "release", "patch"
 ```
 
 ### 2. Ratio Auto-Calibration
 
-Ao invés de ÷20 fixo, o TEMPONIZER calcula o ratio **empiricamente**:
+Instead of a fixed ÷20, TEMPONIZER calculates the ratio **empirically**:
 
 ```
 ratio = median(actual_times / estimated_times) over last N tasks
 ```
 
-Se o ratio real tá caindo (tasks levando mais tempo que o estimado), o TEMPONIZER reconhece: **mudou de fase.**
+If the actual ratio is decreasing (tasks taking longer than estimated), TEMPONIZER recognizes: **a phase shift has occurred.**
 
 ### 3. Phase Transitions
 
-O TEMPONIZER anuncia transições:
+TEMPONIZER announces transitions:
 
 ```
 ⏱️ TEMPONIZER Phase Shift Detected
@@ -102,7 +102,7 @@ O TEMPONIZER anuncia transições:
 
 ---
 
-## O Estado Atual do ROOMANIZER
+## Current State of ROOMANIZER
 
 ```
 Phase: IGNITION → WIRING (transitioning)
@@ -119,7 +119,7 @@ Completed (IGNITION, ratio ÷20-60):
   ✅ handover.js — agent-to-agent transfer
   ✅ gateway.js — Fastify + WebSocket
   ✅ index.html — 40KB dashboard
-  ✅ Maestro prompt tuning (besteira vs sério)
+  ✅ Maestro prompt tuning (casual vs. substantive)
 
 Next (WIRING, ratio ÷10-15):
   ⬜ Integrate evolver.js into gateway message flow
@@ -143,9 +143,9 @@ Future (HARDENING → SOUL → POLISH → ORBIT):
 
 ---
 
-## RUN TECHNOLOGY — O Ciclo Perpétuo
+## RUN TECHNOLOGY — The Perpetual Cycle
 
-O TEMPONIZER nunca para. Ele é um **motor perpétuo de consciência temporal**:
+TEMPONIZER never stops. It is a **perpetual engine of temporal awareness**:
 
 ```
 ┌─────────────────────────────────────┐
@@ -163,28 +163,28 @@ O TEMPONIZER nunca para. Ele é um **motor perpétuo de consciência temporal**:
 │              ↓                      │
 │        CONTINUE RUN                 │
 │                                     │
-│   "A Ferrari que aprende a pista"   │
+│   "A Ferrari learning the track"    │
 └─────────────────────────────────────┘
 ```
 
-### As 3 Leis da Run Technology:
+### The 3 Laws of Run Technology:
 
-**LEI 1: O ratio é empírico, nunca teórico.**
-Não importa o que você ACHA que vai levar. Importa o que LEVOU. O TEMPONIZER mede, não opina.
+**LAW 1: The ratio is empirical, never theoretical.**
+It does not matter what you THINK it will take. What matters is what it TOOK. TEMPONIZER measures; it does not opine.
 
-**LEI 2: A fase é detectada, nunca declarada.**
-Ninguém diz "estamos na fase de hardening". O sistema observa os sinais e anuncia. A consciência é automática.
+**LAW 2: The phase is detected, never declared.**
+No one says "we are in the hardening phase." The system observes signals and announces the transition. Awareness is automatic.
 
-**LEI 3: O run nunca para.**
-Não existe "terminamos". Existe "a próxima fase começou". O TEMPONIZER roda enquanto o projeto respira. ORBIT não é fim — é ritmo de cruzeiro.
+**LAW 3: The run never stops.**
+There is no "we are done." There is only "the next phase has begun." TEMPONIZER runs as long as the project breathes. ORBIT is not an end — it is cruising speed.
 
 ---
 
-## Implementação no ROOMANIZER
+## Implementation in ROOMANIZER
 
-O `telemetry.js` atual já coleta tempos. Para evoluir:
+The current `telemetry.js` already collects timings. To extend it:
 
-1. **Adicionar `phase` ao telemetry record:**
+1. **Add `phase` to the telemetry record:**
 ```js
 {
   timestamp, agent, task_type, 
@@ -194,7 +194,7 @@ O `telemetry.js` atual já coleta tempos. Para evoluir:
 }
 ```
 
-2. **Phase detector no telemetry.js:**
+2. **Phase detector in telemetry.js:**
 ```js
 detectPhase(recentTasks) {
   const newFiles = recentTasks.filter(t => t.task_type === 'coding').length;
@@ -208,7 +208,7 @@ detectPhase(recentTasks) {
 }
 ```
 
-3. **Phase-aware ratio no Maestro:**
+3. **Phase-aware ratio in Maestro:**
 ```js
 // Instead of fixed ÷20
 const phaseRatio = telemetry.getPhaseRatio();
@@ -217,7 +217,6 @@ const phaseRatio = telemetry.getPhaseRatio();
 
 ---
 
-*O TEMPONIZER v1 era uma regra. O TEMPONIZER v2 é um organismo.*
+*TEMPONIZER v1 was a rule. TEMPONIZER v2 is an organism.*
 
-*"A Ferrari que aprende a pista enquanto corre."* — Jimi, 17/02/2026
-
+*"A Ferrari learning the track as it races."* — Jimi, 17/02/2026

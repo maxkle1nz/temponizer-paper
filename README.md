@@ -34,7 +34,6 @@ A survey of 14 agent frameworks (February 2026) found no equivalent for temporal
 | `temponizer.pdf` | Compiled PDF. |
 | `temponizer.tex` | LaTeX source, shaped as an arXiv `article`. |
 | `TEMPONIZER-PHASES.md` | The six phases and their ratio ranges. |
-| `submission-ready.md` | arXiv prep notes: category, related-work gaps, an honest self-review of what a reviewer will attack. |
 
 The empirical data comes from ROOMANIZER — a separate multi-agent orchestration system, built and analyzed in the paper.
 
